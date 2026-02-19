@@ -201,7 +201,7 @@ Batch size:
 
 Enable trigger
 
-4. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/kinesis-stock-processor/lambda_function.py
+4. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/blob/main/kinesis-stock-processor/lambda_function.py
 
 
 ### Step 4: Create DynamoDB Table (Operational Storage)
@@ -307,7 +307,7 @@ Select table:
 Starting position:
     Latest
 ```
-3. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/stock-market-table/lambda_function.py
+3. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/blob/main/stock-market-table/lambda_function.py
 
 ### Step 7: Configure Amazon SNS for Email Alerts
 
@@ -413,7 +413,7 @@ Data format:
 
 4. Define Columns (Schema)
 
-copy the scema from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/schema/schema.json
+copy the scema from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/blob/main/schema/schema.json
 
 This enables Athena to scan only relevant data, improving performance and reducing cost.
 

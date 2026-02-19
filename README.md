@@ -20,7 +20,6 @@ This project builds a real-time stock market data analytics pipeline using AWS, 
 6. Running serverless analytics using Amazon Athena
 7. Applying IAM best practices for secure cloud systems
 
-### [Project Walkthrough & Live Demo](https://www.youtube.com/watch?v=9U20mFqFRDA)
 
 ### Project Architecture:
 <img width="1538" height="750" alt="image" src="https://github.com/user-attachments/assets/ec477d89-a2ee-4bab-8a5e-602d2cd81de4" />
@@ -89,7 +88,7 @@ Verify Docker:
 Clone the project containing the Dockerized producer.
 
 ```sh 
-git clone https://github.com/theprikshitsharma/Real-Time-Stock-Market-Data-Analytics-Pipeline
+git clone https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline
 cd kinesis-producer
 ```
 
@@ -202,7 +201,7 @@ Batch size:
 
 Enable trigger
 
-4. copy the content of python script from https://github.com/theprikshitsharma/Real-Time-Stock-Market-Data-Analytics-Pipeline/kinesis-stock-processor/lambda_function.py
+4. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/kinesis-stock-processor/lambda_function.py
 
 
 ### Step 4: Create DynamoDB Table (Operational Storage)
@@ -308,7 +307,7 @@ Select table:
 Starting position:
     Latest
 ```
-3. copy the content of python script from https://github.com/theprikshitsharma/Real-Time-Stock-Market-Data-Analytics-Pipeline/stock-market-table/lambda_function.py
+3. copy the content of python script from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/stock-market-table/lambda_function.py
 
 ### Step 7: Configure Amazon SNS for Email Alerts
 
@@ -414,7 +413,7 @@ Data format:
 
 4. Define Columns (Schema)
 
-copy the scema from https://github.com/theprikshitsharma/Real-Time-Stock-Market-Data-Analytics-Pipeline/schema/schema.json
+copy the scema from https://github.com/Parisha45/Real-Time-Stock-Market-Data-Analytics-Pipeline/schema/schema.json
 
 This enables Athena to scan only relevant data, improving performance and reducing cost.
 
